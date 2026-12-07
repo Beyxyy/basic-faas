@@ -29,6 +29,7 @@ async fn main() -> std::io::Result<()> {
             .service(routes::healthcheck)
             .service(routes::home)
             .service(routes::list_running_containers)
+            .service(routes::create_container)
     })
     .bind(("127.0.0.1", 8080))?
     .run()
